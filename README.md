@@ -25,4 +25,4 @@
 Ready to clean your GPU drivers? Get the latest version from the official releases page:
 
 👉 **[Download from Releases](../../releases)**
-                    
+                     
